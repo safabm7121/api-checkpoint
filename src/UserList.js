@@ -1,7 +1,7 @@
 
 import React, { useEffect, useState } from "react";
 import axios from "axios";
-import "./UserList.css"; // optional styling file
+import "./UserList.css"; 
 
 function UserList() {
   const [listOfUser, setListOfUser] = useState([]);
